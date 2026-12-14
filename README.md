@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="assets/just-try.gif" width="420" alt="Enthusiastic fisherman: You have to just try!"/>
+  <img src="assets/never-give-up.gif" width="420" alt="Enthusiastic fisherman: Never Give Up!!"/>
 </p>
